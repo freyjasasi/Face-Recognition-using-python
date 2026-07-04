@@ -1,0 +1,5 @@
+# cv2.face (LBPH recognizer) requires the contrib build of OpenCV.
+opencv-contrib-python>=4.5
+numpy>=1.19
+Pillow>=8.0
+PyQt5>=5.15
